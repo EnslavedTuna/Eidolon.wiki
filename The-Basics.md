@@ -32,7 +32,7 @@ test
 
 
 
-[create an anchor](#Test1)
+[create an anchor](#test1)
 
 # Test2
 
@@ -66,5 +66,5 @@ test
 
 
 
-[create an anchor](#Test1)
+[create an anchor](#test1)
 
