@@ -1,22 +1,21 @@
-Welcome to EnslavedTuna's eidolon hunting guide
-[create an anchor](#test1)
 ### Index
-Page 1 basics:
-Welcome
-The eidolons
-Shields + methods
-Synova + methods
-Lures + vombalysts
+[Welcome](#welcome)  
+[The Eidolons](#the-eidolons)  
+[Shields](#shields)  
+[Synova](#synova)  
+[Lures](#lures)
 
-page2: 3x3+ strats
-lure routes
-roles
+### Welcome
+Welcome to EnslavedTuna's eidolon hunting guide
 
-page3: 3x4/5 strats
-start lure strat
-leave party strat
+### The Eidolons
+### Shields
+methods
+### Synova 
+methods
+### Lures 
+vombalysts
 
-Page4: recommended builds
 
 
 
