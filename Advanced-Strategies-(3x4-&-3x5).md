@@ -2,4 +2,4 @@ start lure strat
 leave party strat
 shadow strat
 
-![](https://imgur.com/4slRax1)
+![](https://i.imgur.com/4slRax1.jpg)
