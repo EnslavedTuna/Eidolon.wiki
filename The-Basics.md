@@ -1,6 +1,6 @@
 Welcome to EnslavedTuna's eidolon hunting guide
-
-# Index
+[create an anchor](#test1)
+### Index
 Page 1 basics:
 Welcome
 The eidolons
@@ -19,69 +19,5 @@ leave party strat
 Page4: recommended builds
 
 
-test
 
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-
-
-[create an anchor](#test1)
-
-# Test2
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-test
-
-
-
-[create an anchor](#test1)
 
